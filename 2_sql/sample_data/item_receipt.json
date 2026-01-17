@@ -1,0 +1,35 @@
+[
+	{
+		"sourceId": "warehouse-management", 
+		"msgTime": "2021-07-10T02:21:50.163043+00:00",
+		"msgType": "Item Receipt",
+		"orderType": "ITEM_RECEIPT", 
+		"receiptId": "RECEIPT_001",
+		"supplierId": "SUPPLIER_01",
+		"receivedTime": "2021-07-10T02:21:50.163043+00:00",
+		"receiptDetail": [
+			{
+				"lineNumber": "1",
+				"itemId": "ITEM_001",
+				"expiryDate": "2024-04-30",
+				"quantity": 60,
+				"purchased_amount": 4800.00
+			},
+			{
+				"lineNumber": "1",
+				"itemId": "ITEM_001",
+				"expiryDate": "2024-05-31",
+				"quantity": 40,
+				"purchased_amount": 3200.00
+			},
+			{
+				"lineNumber": "2",
+				"itemId": "ITEM_002",
+				"expiryDate": "2023-12-31",
+				"quantity": 100,
+				"purchased_amount": 30000.00
+			}
+		],
+		"currencyCode": "THB"
+	}
+]

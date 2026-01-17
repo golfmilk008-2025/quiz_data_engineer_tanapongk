@@ -1,0 +1,3 @@
+sourceId,msgTime,msgType,promotionId,promotionName,startTime,endTime,productSku,__product_index
+promotion-management,2020-03-21T04:02:56.490534+00:00,PromotionTimeline,PROMOTION_2021_1111,11/11 2021 Big Deal!!,2021-11-11T00:00:00Z,2021-11-11T23:59:59Z,SKU_001,0
+promotion-management,2020-03-21T04:02:56.490534+00:00,PromotionTimeline,PROMOTION_2021_1111,11/11 2021 Big Deal!!,2021-11-11T00:00:00Z,2021-11-11T23:59:59Z,SKU_002,1

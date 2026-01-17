@@ -1,0 +1,4 @@
+sourceId,msgTime,msgType,itemId,itemType,itemName,createdTime
+item-master,2020-03-21T04:02:56.490534+00:00,Item,ITEM_001,Item,TESTING ITEM 001,2020-03-21T04:02:56.490534+00:00
+item-master,2020-03-21T04:02:56.490534+00:00,Item,DISCOUNT_10,Discount,Discount 10,2020-03-21T04:02:56.490534+00:00
+item-master,2020-03-21T04:02:56.490534+00:00,Item,SHIPPING_FEE,Service,Shipping Fee,2020-03-21T04:02:56.490534+00:00

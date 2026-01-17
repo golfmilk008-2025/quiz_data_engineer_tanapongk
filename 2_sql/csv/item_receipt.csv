@@ -1,0 +1,4 @@
+__detail_index,currencyCode,msgTime,msgType,orderType,expirydate,itemid,linenumber,purchasedamount,quantity,receiptId,receivedTime,sourceId,supplierId
+0,THB,2021-07-10T02:21:50.163043+00:00,Item Receipt,ITEM_RECEIPT,30/4/2024,ITEM_001,1,4800,60,RECEIPT_001,2021-07-10T02:21:50.163043+00:00,warehouse-management,SUPPLIER_01
+1,THB,2021-07-10T02:21:50.163043+00:00,Item Receipt,ITEM_RECEIPT,31/5/2024,ITEM_001,1,3200,40,RECEIPT_001,2021-07-10T02:21:50.163043+00:00,warehouse-management,SUPPLIER_01
+2,THB,2021-07-10T02:21:50.163043+00:00,Item Receipt,ITEM_RECEIPT,31/12/2023,ITEM_002,2,30000,100,RECEIPT_001,2021-07-10T02:21:50.163043+00:00,warehouse-management,SUPPLIER_01
